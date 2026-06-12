@@ -1,0 +1,5 @@
+# Placeholder for production. Update host before going live.
+User-agent: *
+Allow: /
+Disallow: /admin
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
